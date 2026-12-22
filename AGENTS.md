@@ -61,5 +61,5 @@ cargo doc --no-default-features     # build docs
 
 - **Formatting**: `rustfmt` (default settings).
 - **Linting**: `clippy` with all warnings enabled; `dead_code` is denied.
-- **Commit convention**: Angular conventional commits enforced via `sr.yaml`.
+- **Commit convention**: Angular conventional commits. `sr.yaml` maps commit types to release bumps.
 - **Feature flags**: `render` for macroquad-based visualization.

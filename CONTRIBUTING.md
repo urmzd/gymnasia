@@ -20,7 +20,7 @@ just check   # fmt + lint + test
 
 ## Commit convention
 
-This project uses [conventional commits](https://www.conventionalcommits.org/) enforced by [sr](https://github.com/urmzd/sr). Examples:
+This project uses [conventional commits](https://www.conventionalcommits.org/) to determine releases. See [sr.yaml](sr.yaml) for the bump rules.
 
 ```
 feat(envs): add Pendulum environment

@@ -7,7 +7,7 @@
 - [README](https://github.com/urmzd/gymnasia/blob/main/README.md): Installation, usage, and examples
 - [AGENTS.md](https://github.com/urmzd/gymnasia/blob/main/AGENTS.md): Architecture and development guide
 - [CHANGELOG](https://github.com/urmzd/gymnasia/blob/main/CHANGELOG.md): Version history
-- [USAGE](https://github.com/urmzd/gymnasia/blob/main/USAGE.md): Detailed setup instructions
+- [Usage guide](https://github.com/urmzd/gymnasia/blob/main/docs/guides/usage.md): Detailed setup instructions
 
 ## API / Key Files
 
