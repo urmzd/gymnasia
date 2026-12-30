@@ -17,7 +17,7 @@ description: Work with the gymnasia crate -- a pure-Rust implementation of OpenA
 
 - **Language**: Rust (edition 2021)
 - **Build**: `cargo` via `justfile`
-- **Key traits**: `Env` (step, reset), `Renderable`, `Flatten`, `Wrapper` in `src/core/`
+- **Key traits**: `Env` (step, reset), `Renderable`, `Flatten` in `src/core/`; `Wrapper` in `src/wrappers/`
 - **Environments**: `src/envs/classical_control/` -- `cartpole.rs`, `mountain_car.rs`
 - **Spaces**: `src/spaces/` -- `BoxSpace<B: Bounded>`, `Discrete`, `MultiDiscrete`, `MultiBinary`
 - **Wrappers**: `src/wrappers/` -- 13 composable wrappers, `delegate_env!` macro

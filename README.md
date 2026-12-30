@@ -54,7 +54,7 @@
 
 | Requirement | Version |
 |-------------|---------|
-| [Rust](https://rustup.rs/) | 1.82.0+ (2021 edition) |
+| [Rust](https://rustup.rs/) | 1.90.0+ (2021 edition) |
 
 Add the crate (headless):
 
@@ -141,7 +141,7 @@ Wrap an environment to compose behaviors. Read wrapper data through typed method
 ```rust
 use gymnasia::core::Env;
 use gymnasia::envs::classical_control::cartpole::CartPoleEnv;
-use gymnasia::wrappers::{TimeLimit, RecordEpisodeStatistics};
+use gymnasia::wrappers::{TimeLimit, RecordEpisodeStatistics, Wrapper};
 
 let env = CartPoleEnv::new();
 let env = TimeLimit::new(env, 500);

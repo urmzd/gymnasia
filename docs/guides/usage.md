@@ -4,7 +4,7 @@
 
 | Tool | Required | Notes |
 |------|----------|-------|
-| [Rust](https://rustup.rs/) | Yes | 1.82.0+ (2021 edition) |
+| [Rust](https://rustup.rs/) | Yes | 1.90.0+ (2021 edition) |
 | [just](https://github.com/casey/just) | Recommended | Task runner for common commands |
 
 No system C libraries are required. Rendering uses macroquad (pure Rust, compiled from source via the `render` feature).
@@ -68,7 +68,7 @@ cargo run --example=mountain_car --features render
 All tasks are available via `just`:
 
 ```bash
-just              # List all available recipes
+just --list       # List all available recipes
 just fetch        # Fetch dependencies
 just build        # Build the project
 just fmt          # Format code

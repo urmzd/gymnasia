@@ -84,7 +84,7 @@ How gymnasia maps to Python [Gymnasium](https://gymnasium.faraday.ai/) (v1.0).
 |-----------|----------|--------|
 | Pygame backend | Macroquad backend | Feature-gated (`render`) |
 | `render_mode` param | `RenderMode` enum | Equivalent |
-| `rgb_array` return | `RenderMode::RGB` | Equivalent |
+| `rgb_array` return | `RenderMode::SingleRgbArray` / `RenderMode::RgbArray` | Equivalent |
 
 ## Intentional Divergences
 
