@@ -20,9 +20,9 @@
 </p>
 
 <p align="center">
-  <img src="showcase/cartpole.gif" alt="CartPole" width="30%"> &nbsp; <img src="showcase/mountain-car.gif" alt="MountainCar" width="30%"> &nbsp; <img src="showcase/cartpole-headless.gif" alt="CartPole (headless)" width="30%">
+  <img src="showcase/cartpole.gif" alt="A cart moves left and right to keep a pole upright" width="45%"> &nbsp; <img src="showcase/mountain-car.gif" alt="A car swings back and forth in a valley until it reaches the flag" width="45%">
 </p>
-<p align="center"><em>CartPole &middot; MountainCar &middot; CartPole (headless)</em></p>
+<p align="center"><em>CartPole &middot; MountainCar. Each one is played by a short rule in <a href="examples/record_demo.rs">record_demo.rs</a>.</em></p>
 
 ## Contents
 
